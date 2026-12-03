@@ -2,6 +2,10 @@
 
 # Laravel Rust CEP
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-cep?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-cep/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-cep/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-cep/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-cep?style=flat-square)](LICENSE.md)
+
 Brazilian CEP (postal code) lookup for [Laravel for Rust](https://laravel.com/rust). It tries BrasilAPI, then ViaCEP, then AwesomeAPI, accepts the CEP in any formatting, and caches results. Built on the framework's HTTP client — `laravel::http::client::fake()` works in your tests.
 
 Rust port of [jeffersongoncalves/laravel-cep](https://github.com/jeffersongoncalves/laravel-cep). The PHP package keeps addresses in a `cep` table; this crate caches them in process memory.
