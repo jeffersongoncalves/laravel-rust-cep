@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-cep"
+name = "jeffersongoncalves-laravel-rust-cep"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Brazilian CEP lookup for Laravel for Rust: BrasilAPI, ViaCEP and 
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-cep"
 keywords = ["laravel", "cep", "brazil", "address", "postal-code"]
+
+[lib]
+name = "laravel_rust_cep"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }

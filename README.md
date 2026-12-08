@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-cep](https://github.com/jeffersongoncal
 
 ```toml
 [dependencies]
-laravel-rust-cep = "0.2"
+jeffersongoncalves-laravel-rust-cep = "0.2"
 ```
 
 ```rust
